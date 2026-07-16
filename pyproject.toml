@@ -1,0 +1,25 @@
+[project]
+name = "appfolowtesttask"
+version = "0.1.0"
+description = "Test task"
+requires-python = ">=3.14"
+dependencies = []
+
+[dependency-groups]
+dev = [
+    "pytest>=9.0.0",
+    "pytest-html>=4.1.1",
+    "pytest-playwright>=0.7.2",
+    "python-dotenv>=1.2.1",
+]
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+markers = [
+    "e2e: AppFollow browser end-to-end tests",
+]
+log_level = "INFO"
+log_format = "%(asctime)s | %(levelname)s | %(message)s"
+log_date_format = "%H:%M:%S"
+log_cli = true
+log_cli_level = "INFO"

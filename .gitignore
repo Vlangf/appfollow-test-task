@@ -1,0 +1,13 @@
+# Local secrets
+.env
+
+# Python environments and caches
+.venv/
+__pycache__/
+.pytest_cache/
+.idea/
+
+# Playwright and pytest artifacts
+artifacts/
+test-results/
+playwright-report/
